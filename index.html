@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Konverter Suhu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+
+      <h1 class="heading">Konverter Suhu</h1>
+
+      <div class="suhu-container">
+        <label for="celsius">Celsius:</label>
+        <input
+          onchange="hitungSuhu(event)"
+          type="number"
+          name="celsius"
+          id="celsius"
+          placeholder="Masukkan Suhu"
+          class="input"
+        />
+      </div>
+
+      <div class="suhu-container">
+        <label for="fahrenheit">Fahrenheit:</label>
+        <input
+          onchange="hitungSuhu(event)"
+          type="number"
+          name="fahrenheit"
+          id="fahrenheit"
+          placeholder="Masukkan Suhu"
+          class="input"
+        />
+      </div>
+
+      <div class="suhu-container">
+        <label for="kelvin">Kelvin:</label>
+        <input
+          onchange="hitungSuhu(event)"
+          type="number"
+          name="kelvin"
+          id="kelvin"
+          placeholder="Masukkan Suhu"
+          class="input"
+        />
+      </div>
+
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
